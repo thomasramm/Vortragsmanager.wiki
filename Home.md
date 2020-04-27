@@ -1,1 +1,1 @@
-Welcome to the Vortragsmanager wiki!
+Die Dokumentation / Das Handbuch findest du [hier](https://github.com/thomasramm/Vortragsmanager/blob/master/docs/README.md)
